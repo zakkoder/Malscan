@@ -1,0 +1,2 @@
+# SHA256                               LABEL
+44d88612fea8a8f36de82e1278abb02f5f0f5f3f0f2f8f8d8ecf2f9f6a7f6f13 eicar-test-file
